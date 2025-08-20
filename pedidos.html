@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Pedidos - Anped</title>
+    <link rel="stylesheet" href="pedidos.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+             <h1>
+    <img src="Logo_minimalista_loja_moda_feminina_tons_cinza_preto_e_branco-removebg-preview.png" 
+         alt="Logo Anped" style="height: 80px; vertical-align: middle; margin-right: 10px;">
+    Anped
+</h1>
+            <nav>
+                <ul>
+                    <li><a href="teste2.html">Início</a></li>
+                    <li><a href="quemsomos.html">Quem Somos</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="cadastro.html">Cadastro</a></li>
+                    <li><a href="pedidos.html" class="active">Pedidos</a></li>
+                </ul>
+            </nav>
+            <div class="search-container">
+                <input type="text" placeholder="Buscar capinhas...">
+                <button>Buscar</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="pedidos-carrinho container">
+            <h2 class="section-title">Seus Pedidos</h2>
+            <div class="carrinho-vazio" style="display: none;">
+                <p>Seu carrinho está vazio. <a href="produtos.html">Explore nossos produtos!</a></p>
+            </div>
+            <div class="pedidos-lista">
+                <div class="item-pedido">
+                    <div class="item-imagem">
+                        <img src="capinha i15.jpeg" alt="Capa Transparente iPhone 15 Pro Max">
+                    </div>
+                    <div class="item-detalhes">
+                        <h3>Capa Transparente Ultra Resistente</h3>
+                        <p>Modelo: iPhone 15 Pro Max</p>
+                        <p>Preço Unitário: R$ 79,90</p>
+                        <div class="quantidade-controle">
+                            <label for="qtd-item1">Quantidade:</label>
+                            <input type="number" id="qtd-item1" value="1" min="1">
+                            <button class="btn-remover">Remover</button>
+                        </div>
+                        <p class="item-total">Total: R$ 79,90</p>
+                    </div>
+                </div>
+                <div class="item-pedido">
+                    <div class="item-imagem">
+                        <img src="capinha i14.jpeg" alt="Capa de Silicone Azul iPhone 14">
+                    </div>
+                    <div class="item-detalhes">
+                        <h3>Capa de Silicone Premium Azul</h3>
+                        <p>Modelo: iPhone 14</p>
+                        <p>Preço Unitário: R$ 89,90</p>
+                        <div class="quantidade-controle">
+                            <label for="qtd-item2">Quantidade:</label>
+                            <input type="number" id="qtd-item2" value="2" min="1">
+                            <button class="btn-remover">Remover</button>
+                        </div>
+                        <p class="item-total">Total: R$ 179,80</p>
+                    </div>
+                </div>
+                <!-- Mais itens de pedido -->
+            </div>
+            <div class="resumo-pedido">
+                <h3>Resumo do Pedido</h3>
+                <p>Subtotal: <span>R$ 259,70</span></p>
+                <p>Frete: <span>R$ 15,00</span></p>
+                <p class="total-final">Total Geral: <span>R$ 274,70</span></p>
+                <button class="btn-finalizar-compra">Finalizar Compra</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Anped. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
